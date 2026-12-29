@@ -7,7 +7,7 @@ This folder contains the main FDBRN experiment for the NF dataset used in the pa
 - `main.py` is the complete experiment entry point.
 - `data/` is where the two NF MATLAB files should be placed. The files are not included here.
 
-Expected data files and MATLAB keys:
+Expected data files and MATLAB keys, such as:
 
 | File | Key | Expected content |
 |---|---|---|
