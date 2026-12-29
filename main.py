@@ -1,5 +1,5 @@
 # ==========================================================================================
-# Dual-Branch Residual Attention Network for Hyperspectral Image Classification via Adaptive Fourier Decomposition
+# FDBRN: Functional Data-Driven Dual-Branch Residual Network for Hyperspectral Image Classification
 # ==========================================================================================
 
 import os
