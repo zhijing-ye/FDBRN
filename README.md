@@ -38,12 +38,16 @@ The script uses the fixed seeds 202601–202610. For each run it samples 10 labe
 If this code assists your research, please cite our work:
 
 ```bibtex
-@article{ye2026functional,
-  title={Functional Data-Driven Dual-Branch Residual Network for Hyperspectral Image Classification},
-  author={Zhijing Ye and Jie Li and Qiangqiang Yuan and Jiangtao Peng and Jón Atli Benediktsson},
-  journal={IEEE Transactions on Geoscience and Remote Sensing},
+@ARTICLE{11870688,
+  author={Ye, Zhijing and Li, Jie and Yuan, Qiangqiang and Peng, Jiangtao and Benediktsson, Jón Atli},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={Functional Data-Driven Dual-Branch Residual Network for Hyperspectral Image Classification}, 
   year={2026},
-  doi={10.1109/TGRS.2026.3769570}
+  volume={},
+  number={},
+  pages={1-1},
+  doi={10.1109/TGRS.2026.3769570},
+  note={Early Access}
 }
 
 
